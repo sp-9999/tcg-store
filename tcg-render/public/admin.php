@@ -22,7 +22,7 @@
             }
             else {
                 $hashInfo = password_get_info($passwordHash);
-                error_log('Owner login check: has type is ' . $hashInfo['algoName]);
+                error_log('Owner login check: hash type is ' . $hashInfo['algoName']);
             }
             $password = $_POST['password'] ?? '';
 
