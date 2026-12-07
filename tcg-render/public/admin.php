@@ -17,13 +17,6 @@
         $action = $_POST['action'] ?? '';
         if($action === 'login' && !$isOwner){
             $passwordHash = getenv('ADMIN_PASSWORD_HASH');
-            if ($passwordHash === false || $passwordHash === '') {
-                error_log('Owner login check: ADMIN_PASSWORD_HASH is missing or empty.');
-            } 
-            else {
-                $hashInfo = password_get_info($passwordHash);
-                error_log('Owner login check: hash type is ' . $hashInfo['algoName']);
-            }
             $password = $_POST['password'] ?? '';
 
             if(is_string($passwordHash) && is_string($password) && password_verify($password, $passwordHash)){
