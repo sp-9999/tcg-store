@@ -70,10 +70,10 @@
 
                     $taxRate = 0.06625;
                     $taxCents = (int) round($subtotalCents * $taxRate);
-                    $totalCents = $subtotalCents + taxCents;
+                    $totalCents = $subtotalCents + $taxCents;
 
                     $tax = sprintf('%d.%02d', intdiv($taxCents, 100), $taxCents % 100);
-                    $total = sprintf('$d.$02d', intdiv($totalCents, 100), $totalCents % 100);
+                    $total = sprintf('%d.%02d', intdiv($totalCents, 100), $totalCents % 100);
 
                     $saveOrder = $pdo->prepare(
                         "INSERT INTO public.orders
