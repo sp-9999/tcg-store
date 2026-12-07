@@ -22,7 +22,12 @@
             }
             else {
                 $hashInfo = password_get_info($passwordHash);
-                error_log('Owner login check: hash type is ' . $hashInfo['algoName']);
+                if($passwordHash === false || $passwordHash === '') {
+                    error_log('Owner login check: ADMIN_PASSWORD_HASH is missing or empty.');
+                }
+                else {
+                    error_log('Owner login check: hash type is ' . $hashInfo['algoName']);
+                }
             }
             $password = $_POST['password'] ?? '';
 
