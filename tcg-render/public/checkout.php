@@ -82,7 +82,7 @@
                         RETURNING order_id"
                     );
 
-                    $saveOrder >execute([$name, $email, $address, $subtotal, $tax, $total]);
+                    $saveOrder->execute([$name, $email, $address, $subtotal, $tax, $total]);
                     $newOrderId = $saveOrder->fetchColumn();
 
                     $saveItem = $pdo->prepare(
