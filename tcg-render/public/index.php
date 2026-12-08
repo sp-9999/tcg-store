@@ -65,9 +65,8 @@
         </header>
         <p class="notice">
             <strong>Notice:</strong>
-                All orders are simulated. This site does not collect credit card information or process payments. Admin may login through here:
+                All orders are simulated. This site does not collect credit card information or process payments. Admin may login through here: <a href = "https://tcg-store-b7je.onrender.com/admin.php"> Link </a>
         </p>
-        <a href = "https://tcg-store-b7je.onrender.com/admin.php"> Link </a>
 
         <form class="catalog-filter" method="get" action="index.php">
             
