@@ -56,7 +56,7 @@ $canCalculateTotal = true;
 $taxRate = 0.06625; 
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
